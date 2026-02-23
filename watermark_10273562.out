@@ -1,0 +1,15 @@
+usage: cifar10_certify.py [-h] [--watermarkType WATERMARKTYPE]
+                          [--watermarkCount WATERMARKCOUNT]
+                          [--network NETWORK]
+                          [--train_batch_size TRAIN_BATCH_SIZE]
+                          [--test_batch_size TEST_BATCH_SIZE]
+                          [--wm_batch_size WM_BATCH_SIZE]
+                          [--load_path LOAD_PATH] [--lr LR]
+                          [--momentum MOMENTUM] [--wd WD] [--steps STEPS]
+                          [--epochs EPOCHS] [--warmup_epochs WARMUP_EPOCHS]
+                          [--lr_factor LR_FACTOR]
+                          [--robust_noise ROBUST_NOISE]
+                          [--robust_noise_step ROBUST_NOISE_STEP]
+                          [--times TIMES]
+cifar10_certify.py: error: unrecognized arguments: --sigma 1.0
+torch.Size([1, 10])

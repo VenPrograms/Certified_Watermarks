@@ -1,0 +1,101 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) xalt/3.1.4
+torch.Size([1, 10])
+Files already downloaded and verified
+Files already downloaded and verified
+watermark_unrelated_cifar10
+torch.Size([3, 32, 32])
+/home/vchellib/.conda/envs/2025.06-py313/watermark-env/lib/python3.9/site-packages/torch/optim/lr_scheduler.py:240: UserWarning: The epoch parameter in `scheduler.step()` was not necessary and is being deprecated where possible. Please use `scheduler.step()` to step the scheduler. During the deprecation, if epoch is different from None, the closed form is used instead of the new chainable form, where available. Please open an issue if you are unable to replicate your use case: https://github.com/pytorch/pytorch/issues/new/choose.
+  warnings.warn(EPOCH_DEPRECATION_WARNING, UserWarning)
+Epoch 0
+Train
+30.165816326530614
+0.0
+Tests
+14.0625
+13.1875
+39.7
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 1
+Train
+45.98612882653061
+0.0
+Tests
+100.0
+10.390625
+41.25
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 2
+Train
+54.26498724489796
+0.0
+Tests
+93.75
+8.671875
+56.41
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 3
+Train
+60.78204719387755
+0.0
+Tests
+100.0
+10.203125
+53.73
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 4
+Train
+66.02359693877551
+0.0
+Tests
+65.625
+10.015625
+61.2
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 5
+Train
+69.20838647959184
+0.0
+Tests
+100.0
+8.40625
+65.51
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 6
+Train
+27.76626275510204
+100.0
+Tests
+98.4375
+1.0
+37.94
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 7
+Train
+40.154655612244895
+79.6875
+Tests
+6.25
+75.34375
+47.62
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 8
+Train
+51.666135204081634
+100.0
+Tests
+39.0625
+71.109375
+52.34
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 9
+Train
+59.11591198979592
+100.0
+Tests
+100.0
+77.5
+62.03
+./models/watermark_unrelated_cifar10_certify.pth

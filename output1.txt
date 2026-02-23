@@ -1,0 +1,8 @@
+Script started on 2026-02-10 12:36:37-05:00 [TERM="xterm-256color" TTY="/dev/pts/67" COLUMNS="131" LINES="40"]
+[?2004h(/home/vchellib/.conda/envs/2025.06-py313/watermark-env) [1mvchellib@gilbreth-fe00:[cert_watermarks][0m $ ls
+[?2004lCertified_Watermarks  train1.sub	      watermark_10273557.out  watermark_10273571.out
+output1.txt	      watermark_10273553.out  watermark_10273562.out  watermark_10273598.out
+[?2004h(/home/vchellib/.conda/envs/2025.06-py313/watermark-env) [1mvchellib@gilbreth-fe00:[cert_watermarks][0m $ exit
+[?2004lexit
+
+Script done on 2026-02-10 12:36:44-05:00 [COMMAND_EXIT_CODE="0"]

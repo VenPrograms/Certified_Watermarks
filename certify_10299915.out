@@ -1,0 +1,87 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) xalt/3.1.4
+/home/vchellib/cert_watermarks/Certified_Watermarks/cifar10_certify.py:110: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(args.load_path)
+torch.Size([1, 10])
+Files already downloaded and verified
+Files already downloaded and verified
+watermark_textoverlay_cifar10
+Files already downloaded and verified
+torch.Size([3, 32, 32])
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+89.01875
+[445, 826, 944, 662, 56972, 681, 647, 691, 923, 1209, 0]
+[ 0.6953125  1.290625   1.475      1.034375  89.01875    1.0640625
+  1.0109375  1.0796875  1.4421875  1.8890625  0.       ]
+WM Median is  100.0
+#########################
+Epsilon :  0.2
+0.42074029056089696
+420
+100.0
+kth value is  100.0
+#########################
+Epsilon :  0.4
+0.3445782583896758
+344
+100.0
+kth value is  100.0
+#########################
+Epsilon :  0.6
+0.2742531177500736
+274
+100.0
+kth value is  100.0
+#########################
+Epsilon :  0.8
+0.2118553985833967
+211
+100.0
+kth value is  100.0
+#########################
+Epsilon :  1.0
+0.15865525393145707
+158
+96.875
+kth value is  84.375
+#########################
+Epsilon :  1.2
+0.11506967022170822
+115
+65.625
+kth value is  17.1875
+#########################
+Epsilon :  1.4
+0.08075665923377107
+80
+7.8125
+kth value is  0.0
+#########################
+Epsilon :  1.6
+0.054799291699557974
+54
+0.0
+kth value is  0.0
+#########################
+Epsilon :  1.8
+0.03593031911292579
+35
+0.0
+kth value is  0.0
+#########################
+Epsilon :  2.0
+0.022750131948179195
+22
+0.0
+kth value is  0.0

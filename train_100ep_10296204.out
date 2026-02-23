@@ -1,0 +1,935 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) xalt/3.1.4
+torch.Size([1, 10])
+Files already downloaded and verified
+Files already downloaded and verified
+watermark_unrelated_cifar10
+torch.Size([3, 32, 32])
+/home/vchellib/.conda/envs/2025.06-py313/watermark-env/lib/python3.9/site-packages/torch/optim/lr_scheduler.py:240: UserWarning: The epoch parameter in `scheduler.step()` was not necessary and is being deprecated where possible. Please use `scheduler.step()` to step the scheduler. During the deprecation, if epoch is different from None, the closed form is used instead of the new chainable form, where available. Please open an issue if you are unable to replicate your use case: https://github.com/pytorch/pytorch/issues/new/choose.
+  warnings.warn(EPOCH_DEPRECATION_WARNING, UserWarning)
+Epoch 0
+Train
+33.82095025510204
+0.0
+Tests
+100.0
+12.109375
+43.1
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 1
+Train
+48.65672831632653
+0.0
+Tests
+100.0
+13.71875
+49.29
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 2
+Train
+57.4577487244898
+0.0
+Tests
+100.0
+13.140625
+59.01
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 3
+Train
+63.12978316326531
+0.0
+Tests
+100.0
+11.5625
+62.47
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 4
+Train
+68.13217474489795
+0.0
+Tests
+100.0
+12.234375
+59.32
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 5
+Train
+71.33689413265306
+0.0
+Tests
+100.0
+12.828125
+68.57
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 6
+Train
+48.712531887755105
+100.0
+Tests
+100.0
+0.0
+60.99
+./models/watermark_unrelated_cifar10_certify.pth
+tensor([9, 9, 6, 9, 9, 9, 6, 9, 9, 8, 9, 9, 6, 9, 6, 8, 9, 9, 9, 8, 6, 9, 8, 9,
+        9, 9, 9, 6, 9, 9, 6, 9, 6, 9, 9, 9, 9, 8, 8, 8, 8, 6, 6, 9, 9, 9, 9, 8,
+        9, 9, 9, 9, 9, 8, 6, 6, 8, 9, 6, 9, 9, 9, 9, 6], device='cuda:0')
+tensor([4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4,
+        4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4,
+        4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], device='cuda:0')
+Epoch 7
+Train
+59.39891581632653
+0.0
+Tests
+98.4375
+61.265625
+67.93
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 8
+Train
+69.2641900510204
+100.0
+Tests
+98.4375
+67.640625
+67.67
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 9
+Train
+73.13855229591837
+3.125
+Tests
+96.875
+68.140625
+74.9
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 10
+Train
+76.27551020408163
+92.1875
+Tests
+100.0
+70.34375
+69.71
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 11
+Train
+77.69451530612245
+89.0625
+Tests
+95.3125
+75.9375
+76.48
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 12
+Train
+79.30484693877551
+100.0
+Tests
+92.1875
+76.546875
+75.83
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 13
+Train
+80.66804846938776
+100.0
+Tests
+95.3125
+71.03125
+78.1
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 14
+Train
+82.01530612244898
+100.0
+Tests
+100.0
+74.65625
+78.11
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 15
+Train
+83.19515306122449
+4.6875
+Tests
+92.1875
+72.515625
+77.96
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 16
+Train
+84.23549107142857
+100.0
+Tests
+95.3125
+74.890625
+79.67
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 17
+Train
+84.68191964285714
+100.0
+Tests
+93.75
+80.625
+80.09
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 18
+Train
+85.57876275510205
+26.5625
+Tests
+100.0
+86.28125
+81.58
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 19
+Train
+87.109375
+100.0
+Tests
+98.4375
+79.109375
+81.81
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 20
+Train
+87.17713647959184
+100.0
+Tests
+98.4375
+77.65625
+80.16
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 21
+Train
+88.10188137755102
+79.6875
+Tests
+81.25
+77.515625
+82.19
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 22
+Train
+88.1656568877551
+93.75
+Tests
+70.3125
+77.625
+83.3
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 23
+Train
+88.80739795918367
+100.0
+Tests
+100.0
+80.765625
+82.06
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 24
+Train
+89.47305484693878
+100.0
+Tests
+95.3125
+83.046875
+80.0
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 25
+Train
+90.02311862244898
+100.0
+Tests
+100.0
+85.328125
+83.12
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 26
+Train
+90.29416454081633
+100.0
+Tests
+93.75
+83.390625
+84.56
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 27
+Train
+91.35443239795919
+100.0
+Tests
+100.0
+86.4375
+83.22
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 28
+Train
+91.18303571428571
+100.0
+Tests
+100.0
+83.5
+83.55
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 29
+Train
+91.84869260204081
+100.0
+Tests
+100.0
+89.53125
+84.92
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 30
+Train
+92.21141581632654
+7.8125
+Tests
+100.0
+86.921875
+84.99
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 31
+Train
+95.20886479591837
+93.75
+Tests
+100.0
+83.828125
+88.08
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 32
+Train
+96.61989795918367
+100.0
+Tests
+100.0
+85.546875
+88.51
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 33
+Train
+96.875
+100.0
+Tests
+100.0
+89.78125
+88.4
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 34
+Train
+96.97863520408163
+100.0
+Tests
+100.0
+85.125
+88.55
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 35
+Train
+97.25765306122449
+100.0
+Tests
+100.0
+84.125
+88.61
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 36
+Train
+97.34135841836735
+100.0
+Tests
+100.0
+86.71875
+88.63
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 37
+Train
+97.5765306122449
+100.0
+Tests
+100.0
+81.25
+88.59
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 38
+Train
+97.7000956632653
+100.0
+Tests
+100.0
+83.1875
+88.61
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 39
+Train
+97.61639030612245
+100.0
+Tests
+100.0
+88.453125
+88.43
+./models/watermark_unrelated_cifar10_certify.pth
+tensor([9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9,
+        9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9,
+        9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9], device='cuda:0')
+tensor([4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4,
+        4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4,
+        4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], device='cuda:0')
+Epoch 40
+Train
+97.85554846938776
+0.0
+Tests
+100.0
+92.203125
+88.27
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 41
+Train
+98.11065051020408
+100.0
+Tests
+100.0
+90.90625
+88.72
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 42
+Train
+98.03890306122449
+100.0
+Tests
+100.0
+87.4375
+88.47
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 43
+Train
+98.19435586734694
+100.0
+Tests
+100.0
+84.484375
+88.73
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 44
+Train
+98.23820153061224
+100.0
+Tests
+100.0
+86.484375
+88.17
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 45
+Train
+98.2860331632653
+100.0
+Tests
+100.0
+89.171875
+88.48
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 46
+Train
+98.44945790816327
+100.0
+Tests
+100.0
+86.125
+88.83
+./models/watermark_unrelated_cifar10_certify.pth
+tensor([6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6,
+        6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6,
+        6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], device='cuda:0')
+tensor([4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4,
+        4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4,
+        4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], device='cuda:0')
+Epoch 47
+Train
+98.46141581632654
+0.0
+Tests
+100.0
+88.078125
+88.63
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 48
+Train
+98.5530931122449
+100.0
+Tests
+100.0
+91.171875
+88.73
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 49
+Train
+98.5889668367347
+100.0
+Tests
+100.0
+87.53125
+88.54
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 50
+Train
+98.68463010204081
+100.0
+Tests
+100.0
+82.796875
+88.48
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 51
+Train
+98.80022321428571
+100.0
+Tests
+100.0
+86.3125
+88.58
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 52
+Train
+98.85602678571429
+100.0
+Tests
+100.0
+88.390625
+88.61
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 53
+Train
+98.77232142857143
+10.9375
+Tests
+100.0
+89.828125
+88.57
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 54
+Train
+98.83609693877551
+100.0
+Tests
+100.0
+86.65625
+88.62
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 55
+Train
+99.0672831632653
+100.0
+Tests
+100.0
+85.578125
+88.7
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 56
+Train
+99.07525510204081
+100.0
+Tests
+100.0
+82.421875
+88.57
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 57
+Train
+99.21875
+14.0625
+Tests
+100.0
+81.265625
+88.42
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 58
+Train
+99.23867984693878
+100.0
+Tests
+100.0
+84.828125
+88.66
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 59
+Train
+99.24665178571429
+100.0
+Tests
+100.0
+85.765625
+88.73
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 60
+Train
+99.18686224489795
+100.0
+Tests
+100.0
+87.671875
+88.59
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 61
+Train
+99.2625956632653
+96.875
+Tests
+100.0
+89.34375
+88.87
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 62
+Train
+99.35825892857143
+100.0
+Tests
+100.0
+89.28125
+88.95
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 63
+Train
+99.35427295918367
+100.0
+Tests
+100.0
+92.34375
+88.87
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 64
+Train
+99.41007653061224
+100.0
+Tests
+100.0
+90.453125
+88.92
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 65
+Train
+99.44196428571429
+100.0
+Tests
+100.0
+80.796875
+88.78
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 66
+Train
+99.46588010204081
+100.0
+Tests
+100.0
+89.96875
+88.9
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 67
+Train
+99.44196428571429
+100.0
+Tests
+100.0
+82.453125
+88.89
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 68
+Train
+99.50175382653062
+100.0
+Tests
+100.0
+87.078125
+88.84
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 69
+Train
+99.52168367346938
+100.0
+Tests
+100.0
+88.1875
+88.82
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 70
+Train
+99.48182397959184
+100.0
+Tests
+100.0
+91.84375
+88.96
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 71
+Train
+99.49776785714286
+100.0
+Tests
+100.0
+84.03125
+88.73
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 72
+Train
+99.52566964285714
+100.0
+Tests
+100.0
+86.125
+88.86
+./models/watermark_unrelated_cifar10_certify.pth
+tensor([6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 9, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6,
+        6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6,
+        6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], device='cuda:0')
+tensor([4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4,
+        4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4,
+        4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], device='cuda:0')
+Epoch 73
+Train
+99.46189413265306
+0.0
+Tests
+100.0
+92.109375
+88.89
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 74
+Train
+99.5655293367347
+100.0
+Tests
+100.0
+82.203125
+88.89
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 75
+Train
+99.51769770408163
+100.0
+Tests
+100.0
+92.328125
+88.86
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 76
+Train
+99.4937818877551
+100.0
+Tests
+100.0
+90.953125
+88.82
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 77
+Train
+99.5655293367347
+100.0
+Tests
+100.0
+91.421875
+88.89
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 78
+Train
+99.53364158163265
+100.0
+Tests
+100.0
+90.203125
+88.64
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 79
+Train
+99.5376275510204
+100.0
+Tests
+100.0
+90.859375
+88.71
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 80
+Train
+99.58944515306122
+100.0
+Tests
+100.0
+88.953125
+88.67
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 81
+Train
+99.55357142857143
+100.0
+Tests
+100.0
+85.78125
+88.8
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 82
+Train
+99.56951530612245
+100.0
+Tests
+100.0
+85.765625
+88.68
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 83
+Train
+99.50175382653062
+100.0
+Tests
+100.0
+90.4375
+88.93
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 84
+Train
+99.54161352040816
+100.0
+Tests
+100.0
+86.78125
+88.84
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 85
+Train
+99.54559948979592
+100.0
+Tests
+100.0
+94.765625
+88.66
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 86
+Train
+99.57748724489795
+100.0
+Tests
+100.0
+90.703125
+88.75
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 87
+Train
+99.56951530612245
+100.0
+Tests
+100.0
+85.21875
+88.67
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 88
+Train
+99.5655293367347
+100.0
+Tests
+100.0
+84.5
+88.8
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 89
+Train
+99.61336096938776
+100.0
+Tests
+100.0
+89.140625
+88.79
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 90
+Train
+99.58944515306122
+21.875
+Tests
+100.0
+92.96875
+88.84
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 91
+Train
+99.58944515306122
+100.0
+Tests
+100.0
+85.78125
+88.78
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 92
+Train
+99.59741709183673
+100.0
+Tests
+100.0
+87.9375
+88.77
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 93
+Train
+99.59741709183673
+100.0
+Tests
+100.0
+85.65625
+88.79
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 94
+Train
+99.54958545918367
+100.0
+Tests
+100.0
+87.40625
+88.8
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 95
+Train
+99.58147321428571
+100.0
+Tests
+100.0
+88.625
+88.77
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 96
+Train
+99.59343112244898
+100.0
+Tests
+100.0
+83.296875
+88.73
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 97
+Train
+99.70105229591837
+100.0
+Tests
+100.0
+85.6875
+88.78
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 98
+Train
+99.55357142857143
+100.0
+Tests
+100.0
+88.484375
+88.91
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 99
+Train
+99.55357142857143
+100.0
+Tests
+100.0
+84.171875
+88.73
+./models/watermark_unrelated_cifar10_certify.pth

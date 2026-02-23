@@ -1,0 +1,72 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) xalt/3.1.4
+torch.Size([1, 10])
+Files already downloaded and verified
+Files already downloaded and verified
+watermark_unrelated_cifar10
+torch.Size([3, 32, 32])
+/home/vchellib/.conda/envs/2025.06-py313/watermark-env/lib/python3.9/site-packages/torch/optim/lr_scheduler.py:240: UserWarning: The epoch parameter in `scheduler.step()` was not necessary and is being deprecated where possible. Please use `scheduler.step()` to step the scheduler. During the deprecation, if epoch is different from None, the closed form is used instead of the new chainable form, where available. Please open an issue if you are unable to replicate your use case: https://github.com/pytorch/pytorch/issues/new/choose.
+  warnings.warn(EPOCH_DEPRECATION_WARNING, UserWarning)
+Epoch 0
+Train
+32.178730867346935
+0.0
+Tests
+100.0
+7.375
+35.42
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 1
+Train
+47.249681122448976
+0.0
+Tests
+57.8125
+14.140625
+44.77
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 2
+Train
+56.12643494897959
+0.0
+Tests
+100.0
+10.859375
+58.23
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 3
+Train
+62.53188775510204
+0.0
+Tests
+68.75
+12.90625
+61.2
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 4
+Train
+67.66581632653062
+0.0
+Tests
+76.5625
+13.875
+65.94
+./models/watermark_unrelated_cifar10_certify.pth
+Epoch 5
+Train
+71.39269770408163
+0.0
+Tests
+100.0
+12.140625
+68.94
+./models/watermark_unrelated_cifar10_certify.pth
+tensor([6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6,
+        6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6,
+        6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], device='cuda:0')
+tensor([4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4,
+        4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4,
+        4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], device='cuda:0')
+[2026-02-16T21:59:24.138] error: *** JOB 10296032 ON gilbreth-b001 CANCELLED AT 2026-02-16T21:59:24 DUE to SIGNAL Terminated ***

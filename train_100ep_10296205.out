@@ -1,0 +1,21 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) xalt/3.1.4
+torch.Size([1, 10])
+Files already downloaded and verified
+Files already downloaded and verified
+watermark_unrelated_cifar10
+torch.Size([3, 32, 32])
+/home/vchellib/.conda/envs/2025.06-py313/watermark-env/lib/python3.9/site-packages/torch/optim/lr_scheduler.py:240: UserWarning: The epoch parameter in `scheduler.step()` was not necessary and is being deprecated where possible. Please use `scheduler.step()` to step the scheduler. During the deprecation, if epoch is different from None, the closed form is used instead of the new chainable form, where available. Please open an issue if you are unable to replicate your use case: https://github.com/pytorch/pytorch/issues/new/choose.
+  warnings.warn(EPOCH_DEPRECATION_WARNING, UserWarning)
+Epoch 0
+Train
+31.1702806122449
+0.0
+Tests
+100.0
+9.484375
+41.43
+./models/watermark_unrelated_cifar10_certify.pth
+[2026-02-17T00:37:42.059] error: *** JOB 10296205 ON gilbreth-d004 CANCELLED AT 2026-02-17T00:37:42 DUE to SIGNAL Terminated ***
